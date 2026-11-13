@@ -9,7 +9,7 @@ import org.springframework.web.bind.annotation.RestController;
 public class ProductController {
 
   @GetMapping("/product")
-  public Product get(@RequestParam(defaultValue = "MCID0001") String code) {
+  public Product getByCode(@RequestParam(defaultValue = "MCID0001") String code) {
     return new Product("absn-sgsg", "Classic Banking", code, "Transaction Account");
   }
 }
