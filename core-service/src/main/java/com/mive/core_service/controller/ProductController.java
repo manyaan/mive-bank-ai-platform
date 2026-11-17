@@ -1,6 +1,6 @@
-package com.mive.core_service.controllers;
+package com.mive.core_service.controller;
 
-import com.mive.core_service.dtos.Product;
+import com.mive.core_service.dto.response.Product;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestParam;
 import org.springframework.web.bind.annotation.RestController;
